@@ -1,0 +1,175 @@
+
+# ==========================================
+# TRAVO - Tour & Travel Management System
+# Git Ignore Configuration
+# ==========================================
+
+# Composer and Node.js Dependencies
+/vendor/
+/node_modules/
+/bower_components/
+
+# Environment Variables and Credentials
+.env
+.env.*
+!.env.example
+/auth.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+
+# Laravel Generated Files
+/public/build/
+/public/hot
+/public/storage
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# Laravel Storage
+/storage/*.key
+/storage/app/*
+!/storage/app/.gitignore
+!/storage/app/public/
+/storage/app/public/*
+!/storage/app/public/.gitignore
+!/storage/app/private/
+/storage/app/private/*
+!/storage/app/private/.gitignore
+
+# Laravel Framework Cache
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+!/storage/framework/cache/data/
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitignore
+
+# Laravel Sessions and Views
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+
+# Laravel Logs
+/storage/logs/*
+!/storage/logs/.gitignore
+
+# User Uploaded Files
+/public/uploads/
+/public/upload/
+
+# Database Files and Backups
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+/backups/
+/backup/
+
+# Testing and Coverage
+.phpunit.result.cache
+/.phpunit.cache/
+/coverage/
+/.phpunit-watcher.yml
+
+# IDE and Editor Files
+/.idea/
+/.vscode/
+/.fleet/
+/.nova/
+/.zed/
+*.sublime-project
+*.sublime-workspace
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and Temporary Files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build and Cache Files
+/dist/
+/build/
+/.cache/
+/.npm/
+
+# Laravel Local Development
+Homestead.json
+Homestead.yaml
+/.vagrant/
+
+# Project Inspection Files
+/project_structure.txt
+/project_details.txt
+/inspect_project.py
+/how --stat
+
+# Compressed Backups
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Python Temporary Files
+__pycache__/
+*.pyc
+
+
+# Accidental nested GitHub repository
+/TRAVO---Tour-Travel-Management-System/
+
+# Laravel Debugbar
+/storage/debugbar/
+
+# Laravel runtime files
+/storage/logs/*.log
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/views/*.php
+
+# Sensitive environment files
+.env
+.env.*
+!.env.example
+/auth.json
+/storage/*.key
+
+# Local databases and backups
+*.sql
+*.sqlite
+*.sqlite3
+*.bak
+*.log
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Accidental nested GitHub repository
+/TRAVO---Tour-Travel-Management-System/
+
+# Local project inspection files
+/project_structure.txt
+/inspect_project.py
+
+# Video files
+*.mp4
+*.mov
+*.avi
+*.mkv
