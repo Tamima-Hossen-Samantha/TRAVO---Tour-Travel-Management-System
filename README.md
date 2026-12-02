@@ -66,15 +66,9 @@ management, user experience, and role-based authentication.
 
 ## Video Demonstration
 
-<div align="center">
+https://github.com/user-attachments/assets/64eff935-78c3-4c90-be65-4afcc8636504
 
-<img src="docs/demo/demo-thumbnail.png"
-     alt="TRAVO System Demonstration"
-     width="85%">
 
-**Full system demonstration coming soon.**
-
-</div>
 
 
 The demonstration covers the traveler interface, hotel and
