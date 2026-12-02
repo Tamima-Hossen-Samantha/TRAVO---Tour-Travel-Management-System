@@ -781,10 +781,4 @@ See the [LICENSE](LICENSE) file for more details.
 
 ### TRAVO — Explore. Book. Travel.
 
-Developed as part of the Web Programming course at
-the University of Liberal Arts Bangladesh.
-
-If you find this project interesting, consider giving
-the repository a star.
-
 </div>
